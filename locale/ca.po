@@ -108,7 +108,7 @@ msgid "Features"
 msgstr "Característiques"
 
 msgctxt "model:ir.action,name:act_project_work_component"
-msgid "Project Component"
+msgid "Components"
 msgstr "Components"
 
 msgctxt "model:ir.action,name:act_project_work_component_category"
@@ -136,12 +136,12 @@ msgid "Import Features"
 msgstr "Importa funcionalitats"
 
 msgctxt "model:ir.ui.menu,name:menu_project_component"
-msgid "Project Component"
+msgid "Project Components"
 msgstr "Components"
 
 msgctxt "model:ir.ui.menu,name:menu_project_work_component"
-msgid "Component"
-msgstr "Component"
+msgid "Components"
+msgstr "Components"
 
 msgctxt "model:ir.ui.menu,name:menu_project_work_component_category"
 msgid "Component Category"
@@ -189,7 +189,7 @@ msgstr "Administració de components del projecte"
 
 msgctxt "view:project.work.component:"
 msgid "Project Component"
-msgstr "Components projecte"
+msgstr "Components del projecte"
 
 msgctxt "view:project.work.component_category:"
 msgid "Project Component Category"

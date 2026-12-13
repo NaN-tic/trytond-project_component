@@ -28,7 +28,7 @@
             <field name="name">project_work_component_list</field>
         </record>
         <record model="ir.action.act_window" id="act_project_work_component">
-            <field name="name">Project Component</field>
+            <field name="name">Components</field>
             <field name="res_model">project.work.component</field>
         </record>
         <record model="ir.action.act_window.view" id="act_project_work_component_view1">
@@ -195,7 +195,7 @@
         </record>
 
         <!-- Menus -->
-        <menuitem id="menu_project_component" name="Project Component"  parent="project.menu_project" sequence="1" />
+        <menuitem id="menu_project_component" name="Project Components"  parent="project.menu_project" sequence="1" />
 
         <record model="ir.ui.menu-res.group" id="menu_project_component_group_project_component">
           <field name="menu" ref="menu_project_component"/>
@@ -210,7 +210,7 @@
         <menuitem action="act_version" id="menu_version" parent="menu_project_component" sequence="2"/>
         <menuitem action="act_feature" id="menu_feature" parent="menu_project_component" sequence="2"/>
         <menuitem action="wizard_feature_import" id="menu_feature_import" parent="menu_feature" sequence="2"/>
-        <menuitem action="act_project_work_component" id="menu_project_work_component" parent="menu_project_component" sequence="1" name="Component"/>
+        <menuitem action="act_project_work_component" id="menu_project_work_component" parent="menu_project_component" sequence="1" name="Components"/>
         <menuitem action="act_project_work_component_category" id="menu_project_work_component_category" parent="menu_project_component" sequence="1" name="Component Category"/>
     </data>
     <data>
