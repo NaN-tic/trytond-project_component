@@ -1,0 +1,233 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "field:project.work,component_categories:"
+msgid "Component Category"
+msgstr "Categoría del componente"
+
+msgctxt "field:project.work,components:"
+msgid "Components"
+msgstr "Componentes"
+
+msgctxt "field:project.work-project.work_component,component:"
+msgid "Component"
+msgstr "Componente"
+
+msgctxt "field:project.work-project.work_component,work:"
+msgid "Work"
+msgstr "Trabajo"
+
+msgctxt ""
+"field:project.work-project.work_component_category,component_category:"
+msgid "Category Component"
+msgstr "Componente de categoría"
+
+msgctxt "field:project.work-project.work_component_category,work:"
+msgid "Work"
+msgstr "Trabajo"
+
+msgctxt "field:project.work.component,category:"
+msgid "Category"
+msgstr "Categoría"
+
+msgctxt "field:project.work.component,comment:"
+msgid "Comment"
+msgstr "Comentario"
+
+msgctxt "field:project.work.component,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:project.work.component,owner:"
+msgid "Owner"
+msgstr "Titular"
+
+msgctxt "field:project.work.component,url:"
+msgid "URL"
+msgstr "URL"
+
+msgctxt "field:project.work.component.feature,component:"
+msgid "Component"
+msgstr "Componente"
+
+msgctxt "field:project.work.component.feature,date:"
+msgid "Date"
+msgstr "Fecha"
+
+msgctxt "field:project.work.component.feature,description:"
+msgid "Description"
+msgstr "Descripción"
+
+msgctxt "field:project.work.component.feature,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:project.work.component.feature,version:"
+msgid "Version"
+msgstr "Versión"
+
+msgctxt "field:project.work.component.feature.import.start,component:"
+msgid "Component"
+msgstr "Componente"
+
+msgctxt "field:project.work.component.feature.import.start,file_:"
+msgid "File"
+msgstr "Archivo"
+
+msgctxt "field:project.work.component.feature.import.start,version:"
+msgid "Version"
+msgstr "Versión"
+
+msgctxt "field:project.work.component.version,deprecation_date:"
+msgid "Deprecation Date"
+msgstr "Fecha de obsolescencia"
+
+msgctxt "field:project.work.component.version,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:project.work.component.version,release_date:"
+msgid "Release Date"
+msgstr "Fecha de lanzamiento"
+
+msgctxt "field:project.work.component_category,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "help:project.work.component.feature.import.start,component:"
+msgid "Default componet to assign all new features"
+msgstr ""
+"Componente predeterminado al que se asignarán las nuevas funcionalidades"
+
+msgctxt "model:ir.action,name:act_feature"
+msgid "Features"
+msgstr "Funcionalidades"
+
+msgctxt "model:ir.action,name:act_features_from_components"
+msgid "Features"
+msgstr "Funcionalidades"
+
+msgctxt "model:ir.action,name:act_project_work_component"
+msgid "Components"
+msgstr "Componentes"
+
+msgctxt "model:ir.action,name:act_project_work_component_category"
+msgid "Project Component Category"
+msgstr "Categoría del componente del proyecto"
+
+msgctxt "model:ir.action,name:act_version"
+msgid "Versions"
+msgstr "Versiones"
+
+msgctxt "model:ir.action,name:act_work_from_component"
+msgid "Tasks"
+msgstr "Tareas"
+
+msgctxt "model:ir.action,name:wizard_feature_import"
+msgid "Import Features"
+msgstr "Importar las funcionalidades"
+
+msgctxt "model:ir.ui.menu,name:menu_feature"
+msgid "Features"
+msgstr "Funcionalidades"
+
+msgctxt "model:ir.ui.menu,name:menu_feature_import"
+msgid "Import Features"
+msgstr "Importar las funcionalidades"
+
+msgctxt "model:ir.ui.menu,name:menu_project_component"
+msgid "Project Components"
+msgstr "Componentes de proyecto"
+
+msgctxt "model:ir.ui.menu,name:menu_project_work_component"
+msgid "Components"
+msgstr "Componentes"
+
+msgctxt "model:ir.ui.menu,name:menu_project_work_component_category"
+msgid "Component Category"
+msgstr "Categoría del componente"
+
+msgctxt "model:ir.ui.menu,name:menu_version"
+msgid "Versions"
+msgstr "Versiones"
+
+msgctxt "model:project.work-project.work_component,name:"
+msgid "Project Work - Component"
+msgstr "Trabajo de proyecto - Componente"
+
+msgctxt "model:project.work-project.work_component,string:"
+msgid "Project Work - Project Work Component"
+msgstr "Trabajo de proyecto - Componente"
+
+msgctxt "model:project.work-project.work_component_category,name:"
+msgid "Project Work - Component Category"
+msgstr "Trabajo de proyecto - Categoría de componentes"
+
+msgctxt "model:project.work-project.work_component_category,string:"
+msgid "Project Work - Project Work Component Category"
+msgstr "Trabajo de proyecto - Categoría de componente"
+
+msgctxt "model:project.work.component,name:"
+msgid "Project Component"
+msgstr "Componente de proyecto"
+
+msgctxt "model:project.work.component,string:"
+msgid "Project Work Component"
+msgstr "Componente de proyecto"
+
+msgctxt "model:project.work.component.feature,name:"
+msgid "Project Component Feature"
+msgstr "Funcionalidad del componente de proyecto"
+
+msgctxt "model:project.work.component.feature,string:"
+msgid "Project Work Component Feature"
+msgstr "Funcionalidad del componente de proyecto"
+
+msgctxt "model:project.work.component.feature.import.start,name:"
+msgid "Feature Import Start"
+msgstr "Inicio de la importación de funcionalidades"
+
+msgctxt "model:project.work.component.feature.import.start,string:"
+msgid "Project Work Component Feature Import Start"
+msgstr "Inicio de la importación de funcionalidades del componente"
+
+msgctxt "model:project.work.component.version,name:"
+msgid "Project Component Version"
+msgstr "Versión del componente de proyecto"
+
+msgctxt "model:project.work.component.version,string:"
+msgid "Project Work Component Version"
+msgstr "Versión del componente de proyecto"
+
+msgctxt "model:project.work.component_category,name:"
+msgid "Project Component Category"
+msgstr "Categoría del componente del proyecto"
+
+msgctxt "model:project.work.component_category,string:"
+msgid "Project Work Component Category"
+msgstr "Categoría de componente de proyecto"
+
+msgctxt "model:res.group,name:group_project_component"
+msgid "Project Component"
+msgstr "Componente de proyecto"
+
+msgctxt "model:res.group,name:group_project_component_admin"
+msgid "Project Component Administration"
+msgstr "Administración de componentes de proyecto"
+
+msgctxt "view:project.work.component:"
+msgid "Project Component"
+msgstr "Componente de proyecto"
+
+msgctxt "view:project.work.component_category:"
+msgid "Project Component Category"
+msgstr "Categoría del componente del proyecto"
+
+msgctxt "wizard_button:project.work.component.feature.import,start,end:"
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgctxt "wizard_button:project.work.component.feature.import,start,import_:"
+msgid "Import"
+msgstr "Importar"
