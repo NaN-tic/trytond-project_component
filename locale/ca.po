@@ -202,3 +202,31 @@ msgstr "Cancel·la"
 msgctxt "wizard_button:project.work.component.feature.import,start,import_:"
 msgid "Import"
 msgstr "Importa"
+
+msgctxt "model:project.work-project.work_component,string:"
+msgid "Project Work - Project Work Component"
+msgstr "Treball de projecte - Component"
+
+msgctxt "model:project.work-project.work_component_category,string:"
+msgid "Project Work - Project Work Component Category"
+msgstr "Treball de projecte - Categoria de component"
+
+msgctxt "model:project.work.component,string:"
+msgid "Project Work Component"
+msgstr "Component de projecte"
+
+msgctxt "model:project.work.component.feature,string:"
+msgid "Project Work Component Feature"
+msgstr "Funcionalitat del component de projecte"
+
+msgctxt "model:project.work.component.feature.import.start,string:"
+msgid "Project Work Component Feature Import Start"
+msgstr "Inici de la importació de funcionalitats del component"
+
+msgctxt "model:project.work.component.version,string:"
+msgid "Project Work Component Version"
+msgstr "Versió del component del projecte"
+
+msgctxt "model:project.work.component_category,string:"
+msgid "Project Work Component Category"
+msgstr "Categoria de component de projecte"
